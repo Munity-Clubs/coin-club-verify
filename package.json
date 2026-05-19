@@ -1,0 +1,52 @@
+{
+  "name": "@munity/coin-club-verify",
+  "version": "0.1.0",
+  "description": "Solana Coin Club deployer verification primitives extracted from Munity.",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "vitest run src/__tests__/coin-club-verify.test.js",
+    "example": "node examples/server-verify-flow.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "README.md",
+    "examples/*.js",
+    "src/*.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Munity-Clubs/coin-club-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Munity-Clubs/coin-club-verify/issues"
+  },
+  "homepage": "https://github.com/Munity-Clubs/coin-club-verify#readme",
+  "license": "Apache-2.0",
+  "keywords": [
+    "solana",
+    "spl-token",
+    "token-2022",
+    "deployer-verification",
+    "coin-club",
+    "wallet-signature"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.18 <23"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@solana/web3.js": "1.98.4",
+    "tweetnacl": "^1.0.3",
+    "vitest": "^4.1.5"
+  }
+}
