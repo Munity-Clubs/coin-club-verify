@@ -1,4 +1,4 @@
-# Security Threat Model — `@munity/coin-club-verify`
+# Security Threat Model — `@munityclubs/coin-club-verify`
 
 > **Scope:** v0.1 (published) and v0.2 (target September 2026)
 > **Audience:** external security auditors, integrators, security researchers
@@ -9,7 +9,7 @@
 
 ## 1. Package Purpose
 
-`@munity/coin-club-verify` is a Solana-native trust primitive that verifies a community's claim to a specific SPL token. The package composes three on-chain checks into a single verifiable result:
+`@munityclubs/coin-club-verify` is a Solana-native trust primitive that verifies a community's claim to a specific SPL token. The package composes three on-chain checks into a single verifiable result:
 
 1. **Deployer resolution** — resolve the wallet that originally deployed the SPL mint.
 2. **Signature challenge** — challenge that wallet to sign a TTL-bound message tying it to a specific community context.
@@ -89,7 +89,7 @@ Each threat lists the mitigation in v0.1 (currently published) and the hardening
 
 ## 8. Integrator Responsibilities
 
-Adopters of `@munity/coin-club-verify` are responsible for the following. These are tracked here so audit firms can scope what the package guarantees vs what it delegates:
+Adopters of `@munityclubs/coin-club-verify` are responsible for the following. These are tracked here so audit firms can scope what the package guarantees vs what it delegates:
 
 - Use a nonce-store implementation that satisfies the documented TTL + single-use guarantees.
 - Validate the verification result on the **server side**, not in client-side code.

@@ -1,4 +1,4 @@
-# @munity/coin-club-verify
+# @munityclubs/coin-club-verify
 
 Reusable Solana Coin Club deployer-verification primitives extracted from
 Munity.
@@ -9,7 +9,7 @@ mint, then lock a community display name to the mint's on-chain symbol.
 ## Install
 
 ```sh
-npm install @munity/coin-club-verify @solana/web3.js tweetnacl
+npm install @munityclubs/coin-club-verify @solana/web3.js tweetnacl
 ```
 
 ## What It Verifies
@@ -38,7 +38,7 @@ import {
   validateDeployerChallenge,
   buildChallengeMessage,
   verifyCoinClubDeployer,
-} from "@munity/coin-club-verify";
+} from "@munityclubs/coin-club-verify";
 
 // GET /challenge
 const challenge = createDeployerChallenge({

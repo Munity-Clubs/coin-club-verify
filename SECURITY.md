@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you believe you have found a security vulnerability in `@munity/coin-club-verify`, please report it privately by emailing **`security@munity.club`**.
+If you believe you have found a security vulnerability in `@munityclubs/coin-club-verify`, please report it privately by emailing **`security@munity.club`**.
 
 Please do **not** open public GitHub issues for suspected security vulnerabilities. The maintainers monitor `security@munity.club` and will route reports to the engineering owner.
 
@@ -48,4 +48,4 @@ Researchers who report valid vulnerabilities under this policy are credited in t
 
 **`security@munity.club`**
 
-Munity maintains `security@munity.club` as the dedicated channel for vulnerability reports across all `@munity/*` packages. PGP key publication is on the v0.2 roadmap; until then, please treat reports as transport-encrypted-in-flight only.
+Munity maintains `security@munity.club` as the dedicated channel for vulnerability reports across all `@munityclubs/*` packages. PGP key publication is on the v0.2 roadmap; until then, please treat reports as transport-encrypted-in-flight only.

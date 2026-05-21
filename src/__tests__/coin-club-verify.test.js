@@ -110,7 +110,7 @@ function expectChallengeCode(fn, code) {
   }
 }
 
-describe("@munity/coin-club-verify package boundary", () => {
+describe("@munityclubs/coin-club-verify package boundary", () => {
   it("verifies a signed deployer challenge, token metadata, and name lock", async () => {
     const message = buildChallengeMessage({
       origin: "https://munity.club",

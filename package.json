@@ -1,5 +1,5 @@
 {
-  "name": "@munity/coin-club-verify",
+  "name": "@munityclubs/coin-club-verify",
   "version": "0.1.0",
   "description": "Solana Coin Club deployer verification primitives extracted from Munity.",
   "type": "module",

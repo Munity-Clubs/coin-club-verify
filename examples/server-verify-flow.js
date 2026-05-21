@@ -51,7 +51,7 @@ const APP_ORIGIN = "https://app.munity.club";
 const APP_USER_ID = "user_abc123";
 
 console.log("──────────────────────────────────────");
-console.log(" @munity/coin-club-verify tutorial run");
+console.log(" @munityclubs/coin-club-verify tutorial run");
 console.log("──────────────────────────────────────");
 console.log(`Signer wallet: ${signerWallet}`);
 console.log(`Coin mint:     ${COIN_MINT}`);
