@@ -1,5 +1,10 @@
 # @munityclubs/coin-club-verify
 
+[![npm version](https://img.shields.io/npm/v/@munityclubs/coin-club-verify.svg?style=flat-square)](https://www.npmjs.com/package/@munityclubs/coin-club-verify)
+[![License](https://img.shields.io/npm/l/@munityclubs/coin-club-verify.svg?style=flat-square)](./LICENSE)
+[![Security Policy](https://img.shields.io/badge/security-policy-blue?style=flat-square)](./SECURITY.md)
+[![Handoff](https://img.shields.io/badge/handoff-doc-green?style=flat-square)](./HANDOFF.md)
+
 Reusable Solana Coin Club deployer-verification primitives extracted from
 Munity.
 
